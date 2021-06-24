@@ -1,9 +1,9 @@
-### MVP list
-## 1. Hosting on Heroku (1 day)
-## 2. New account creation, login, and guest/demo login (1 day)
+## MVP list
+# 1. Hosting on Heroku (1 day)
+# 2. New account creation, login, and guest/demo login (1 day)
  * Users can sign up, sign in, logout
  * Demo login
-## 3. Profiles (1 day)
+# 3. Profiles (1 day)
  * Users can have multiple profiles
  * Profiles will have unique lists
 ## 4. My List (1 day)
