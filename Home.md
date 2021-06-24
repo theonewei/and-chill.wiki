@@ -1,8 +1,8 @@
 Welcome to the blockix wiki!
 
-## Blockix Design Documents
+## &Chill Design Documents
 
-Blockix Live
+&Chill Live
 * MVP list
 * Schema
 * Sample State
