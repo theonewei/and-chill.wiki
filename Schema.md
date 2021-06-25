@@ -1,5 +1,7 @@
 # Schema
 
+## `users`
+
 | `id`              | integer  | not null, primary key     |
 |-----------------|----------|---------------------------|
 | `email`           | integer  | not null, indexed, unique |
