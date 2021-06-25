@@ -1,6 +1,7 @@
 # Schema
 
 ## `users`
+***
 
 | column name              | data type  | details     |
 |-----------------|----------|---------------------------|
@@ -11,3 +12,37 @@
 | `session_token`   | string   | not null, indexed, unique |
 | `created_at`      | datetime | not null                  |
 | `updated_at`      | datetime | not null                  |
+
+## `media`
+***
+
+| id              | integer  | not null, primary key     |
+|-----------------|----------|---------------------------|
+| email           | integer  | not null, indexed, unique |
+| subscription    | string   | not null                  |
+| password_digest | string   | not null, indexed, unique |
+| session_token   | string   | not null, indexed, unique |
+| created_at      | datetime | not null                  |
+| updated_at      | datetime | not null                  |
+
+## `playback_locations`
+***
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| id               | integer   | not null, primary key          |
+| user_id          | integer   | not null, indexed, foreign key |
+| media_id         | integer   | not null, indexed, foreign key |
+| current_location | integer   |                                |
+| created_at       | datetime  | not null                       |
+| updated_at       | datetime  | not null                       |
+
+
+## `lists`
+***
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| id               | integer   | not null, primary key          |
+| user_id          | integer   | not null, indexed, foreign key |
+| media_id         | integer   | not null, indexed, foreign key |
+| created_at       | datetime  | not null                       |
+| updated_at       | datetime  | not null                       |
