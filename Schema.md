@@ -31,7 +31,7 @@
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
-index on `name, unique: true`
+* index on `name, unique: true`
 
 ## `playback_locations`
 ***
@@ -44,9 +44,9 @@ index on `name, unique: true`
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
-`user_id` references `users`
-`media_id` references `media`
-index on `[:user_id, :media_id], unique: true`
+* `user_id` references `users`
+* `media_id` references `media`
+* index on `[:user_id, :media_id], unique: true`
 
 ## `lists`
 ***
@@ -58,6 +58,6 @@ index on `[:user_id, :media_id], unique: true`
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
-`user_id` references `users`
-`media_id` references `media`
-index on `[:user_id, :media_id], unique: true`
+* `user_id` references `users`
+* `media_id` references `media`
+* index on `[:user_id, :media_id], unique: true`
