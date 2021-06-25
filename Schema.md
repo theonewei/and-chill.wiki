@@ -12,6 +12,7 @@
 | `session_token`   | string   | not null, indexed, unique |
 | `created_at`      | datetime | not null                  |
 | `updated_at`      | datetime | not null                  |
+
 * index on `email, unique: true`
 * index on `password_digest, unique: true`
 * index on `session_token, unique: true`
@@ -42,6 +43,7 @@ index on `name, unique: true`
 | `current_location` | integer   |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
+
 `user_id` references `users`
 `media_id` references `media`
 
@@ -54,5 +56,6 @@ index on `name, unique: true`
 | `media_id`         | integer   | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
+
 `user_id` references `users`
 `media_id` references `media`
