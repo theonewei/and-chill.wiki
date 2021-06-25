@@ -2,8 +2,9 @@
 
 ## `users`
 
-| `id`              | integer  | not null, primary key     |
+| column name              | data type  | details     |
 |-----------------|----------|---------------------------|
+| `id`              | integer  | not null, primary key     |
 | `email`           | integer  | not null, indexed, unique |
 | `subscription`    | string   | not null                  |
 | `password_digest` | string   | not null, indexed, unique |
