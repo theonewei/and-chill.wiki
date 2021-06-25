@@ -29,6 +29,7 @@
 | `views`       | integer   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
+index on `name, unique: true`
 
 ## `playback_locations`
 ***
@@ -40,7 +41,8 @@
 | `current_location` | integer   |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
-
+`user_id` references `users`
+`media_id` references `media`
 
 ## `lists`
 ***
@@ -51,3 +53,5 @@
 | `media_id`         | integer   | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
+`user_id` references `users`
+`media_id` references `media`
