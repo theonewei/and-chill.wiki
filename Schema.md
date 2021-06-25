@@ -46,6 +46,7 @@ index on `name, unique: true`
 
 `user_id` references `users`
 `media_id` references `media`
+index on `[:user_id, :media_id], unique: true`
 
 ## `lists`
 ***
@@ -59,3 +60,4 @@ index on `name, unique: true`
 
 `user_id` references `users`
 `media_id` references `media`
+index on `[:user_id, :media_id], unique: true`
