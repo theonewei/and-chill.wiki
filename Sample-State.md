@@ -1,6 +1,6 @@
 > # Sample State
 > ***
-> json```{
+> ```json{
 >   media_lists: {
 >     popular: {
 >       1: {
