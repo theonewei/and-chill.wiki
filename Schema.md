@@ -10,6 +10,7 @@
 | `subscription`    | string   | not null                  |
 | `password_digest` | string   | not null, indexed, unique |
 | `session_token`   | string   | not null, indexed, unique |
+| `image_url`   | string   |  |
 | `created_at`      | datetime | not null                  |
 | `updated_at`      | datetime | not null                  |
 
