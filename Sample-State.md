@@ -1,6 +1,6 @@
 > # Sample State
 > ***
-> {
+> json```{
 >   media_lists: {
 >     popular: {
 >       1: {
@@ -54,4 +54,4 @@
 >     id: 1,
 >     profile_picture: 'dog.jpg'
 >   }
-> }
+> }```
