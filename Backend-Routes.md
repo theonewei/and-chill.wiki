@@ -3,6 +3,7 @@
 #HTML
 ***
 #API Endpoints
+***
 `users`
 * `POST /api/user` - sign up
 * `PATCH /api/user` - edit user password, email, and plan
