@@ -3,18 +3,18 @@
 * `/`
   * `root`
 * `/login'
- * `Session Form`
+  * `Session Form`
 * `/signup`
- * `Session Form`
+  * `Session Form`
 * `/user/edit`
- * `UserForm`
+  * `UserForm`
 * `/profiles`
- * `ProfileItem`
+  * `ProfileItem`
 * `/profile/new`
- * `ProfileForm`
+  * `ProfileForm`
 * `/browse`
- * `CategoryIndex`
-  * `CategoryIndexItem`
-   * `VideoComponent`
+  * `CategoryIndex`
+    * `CategoryIndexItem`
+      * `VideoComponent`
 * `/video/:id`
- * `VideoComponent`
+  * `VideoComponent`
