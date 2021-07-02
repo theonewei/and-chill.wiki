@@ -9,6 +9,6 @@
  * BONUS: Save playback location
 ### 4. Genre Index (1 day)
  * Save movies and shows into lists by genre or my list
-### 6. Media Search (2 days)
+### 5. Media Search (2 days)
  * Users can find movies by title
-### 7. Production README
+### 6. Production README
