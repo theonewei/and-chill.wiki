@@ -36,13 +36,15 @@
 | `id`          | integer   | not null, primary key     |
 | `name`      | string    | not null, indexed, unique |
 | `type`        | string    | not null                  |
-| `genre`       | string    | not null                  |
+| `genre_id`       | string    | not null,foreign key, indexed                  |
 | `info`        | text      | not null                  |
 | `views`       | integer   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
 * index on `name, unique: true`
+* index on `genre`
+* `genre_id` references `genres`
 
 ## `playback_locations`
 ***
@@ -72,3 +74,12 @@
 * `user_id` references `users`
 * `media_id` references `media`
 * index on `[:user_id, :media_id], unique: true`
+
+## `genres`
+***
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `name`|string|not null, unique
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
