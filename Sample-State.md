@@ -1,7 +1,5 @@
 # Sample State
 ***
-
-
 ```json
 {
     entities:{
