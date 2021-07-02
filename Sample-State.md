@@ -1,8 +1,8 @@
-> # Sample State
-> ***
+# Sample State
+***
 
 
-> ```json{
+```json{
     entities:{
         users: {
             1: {
