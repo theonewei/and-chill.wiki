@@ -2,7 +2,8 @@
 ***
 
 
-```json{
+```json
+{
     entities:{
         users: {
             1: {
@@ -59,4 +60,5 @@
     session: {
         current_user: 5
     }
-}```
+}
+```
