@@ -17,8 +17,11 @@
   * `CategoryIndex`
     * `CategoryIndexItem`
       * `VideoComponent`
+      * `DescriptionComponent`
 * `/genre/:id`
   * `CategoryIndex`
     * `CategoryIndexItem`
+      * `VideoComponent`
+      * `DescriptionComponent`
 * `/video/:id`
   * `VideoComponent`
