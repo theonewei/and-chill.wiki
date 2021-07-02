@@ -8,9 +8,8 @@
 | `id`              | integer  | not null, primary key     |
 | `email`           | integer  | not null, indexed, unique |
 | `subscription`    | string   | not null                  |
-| `password_digest` | string   | not null, indexed, unique |
+| `password_digest` | string   | not null, |
 | `session_token`   | string   | not null, indexed, unique |
-| `image_url`   | string   |  |
 | `created_at`      | datetime | not null                  |
 | `updated_at`      | datetime | not null                  |
 
@@ -22,11 +21,13 @@
 | column name              | data type  | details     |
 |-----------------|----------|---------------------------|
 | `id`              | integer  | not null, primary key     |
+| `user_id`          | integer   | not null, indexed, foreign key |
 | `name`    | string   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
-* index on `name, unique: true`
+* index on `name`
+* index on `user_id`
 
 ## `media`
 ***
@@ -39,8 +40,6 @@
 | `genre`       | string    | not null                  |
 | `info`        | text      | not null                  |
 | `views`       | integer   | not null                  |
-| `image_url`       | string   | not null                  |
-| `video_url`       | string   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
@@ -74,17 +73,3 @@
 * `user_id` references `users`
 * `media_id` references `media`
 * index on `[:user_id, :media_id], unique: true`
-
-## `user_profiles`
-***
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| `id`               | integer   | not null, primary key          |
-| `user_id`          | integer   | not null, indexed, foreign key |
-| `profile_id`         | integer   | not null, indexed, foreign key |
-| `created_at`       | datetime  | not null                       |
-| `updated_at`       | datetime  | not null                       |
-
-* `user_id` references `users`
-* `profile_id` references `profiles`
-* index on `[:user_id, :profile_id], unique: true`
