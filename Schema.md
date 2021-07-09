@@ -28,7 +28,7 @@
 * index on `name`
 * index on `user_id`
 
-## `media`
+## `videos`
 ***
 
 | column name | data type | details                   |
@@ -52,14 +52,14 @@
 |------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
 | `profile_id`          | integer   | not null, indexed, foreign key |
-| `media_id`         | integer   | not null, indexed, foreign key |
+| `video_id`         | integer   | not null, indexed, foreign key |
 | `current_location` | integer   |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
 * `user_id` references `users`
-* `media_id` references `media`
-* index on `[:user_id, :media_id], unique: true`
+* `video_id` references `video`
+* index on `[:user_id, :video_id], unique: true`
 
 ## `lists`
 ***
@@ -67,13 +67,13 @@
 |------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
 | `profile_id`          | integer   | not null, indexed, foreign key |
-| `media_id`         | integer   | not null, indexed, foreign key |
+| `video_id`         | integer   | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
 * `profile_id` references `profiles`
-* `media_id` references `media`
-* index on `[:user_id, :media_id], unique: true`
+* `video_id` references `videos`
+* index on `[:user_id, :video_id], unique: true`
 
 ## `genres`
 ***
